@@ -76,12 +76,12 @@
     background-color: rgb(255, 255, 255,0.15);
     padding: 0.5rem 2rem;
     cursor: pointer;
-    /* display: none; */
+    display: none;
 
 
 }
 .btn.active{
-    display: flex;
+    display: block;
 }
 .win{
     background-color: green;
